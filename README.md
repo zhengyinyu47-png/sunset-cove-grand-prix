@@ -4,7 +4,6 @@
 ![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/zhengyinyu47-png/sunset-cove-grand-prix/rank.svg)
 ![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/zhengyinyu47-png/sunset-cove-grand-prix/reward.svg)
 
-
 An original pseudo-3D kart racer that runs offline in a desktop browser.
 Race 7 rival karts over 3 laps of a seaside circuit at golden hour: grab
 floating `?` crates for items (Comet Boost, Bubble Guard, Honey Slick),

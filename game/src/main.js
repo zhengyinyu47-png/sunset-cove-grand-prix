@@ -1,4 +1,5 @@
 // Sunset Cove Grand Prix v2 — original pseudo-3D kart racer, offline, no assets.
+// Revised after headless-Chromium screenshot rounds: rival scale and placement fixed.
 const cv = document.getElementById('game');
 const ctx = cv.getContext('2d');
 const statusEl = document.getElementById('status');
